@@ -1,15 +1,14 @@
-# The blubbel Protocol (BBB)
-## Used Algorithms and Standards
+# Used Algorithms and Standards
 Each client has a [RSA](https://en.wikipedia.org/wiki/RSA_%28cryptosystem%29) public / private key pair.
 Session keys are generated with [Diffie-Hellman key exchange](https://en.wikipedia.org/wiki/Diffie–Hellman_key_exchange).
 Messages are encrypted with [AES-256](https://en.wikipedia.org/wiki/Advanced_Encryption_Standard)
 
-## Packet Structure
+# Packet Structure
 A BBB packet always has the following layout:
 
 `[request type / response type (1 byte)][message length (4 bytes)][message (X bytes]`
 
-## Request / Response Types Overview
+## Request And Response Types
 |Value |Request       |Response         |
 |--:   |--:           |--:              |
 |`0x01`|Login         |Login accepted   |
