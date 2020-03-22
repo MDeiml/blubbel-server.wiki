@@ -1,3 +1,5 @@
+_New types:  register_request register_reply contact_query contact_request contact_reply contact_details_
+
 # Used Algorithms and Standards
 Each client has a [RSA](https://en.wikipedia.org/wiki/RSA_%28cryptosystem%29) public / private key pair.
 Session keys are generated with [Diffie-Hellman-Merkle key exchange](https://en.wikipedia.org/wiki/Diffie–Hellman_key_exchange).
